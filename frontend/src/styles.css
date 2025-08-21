@@ -1,0 +1,11 @@
+/* Tailwind entry points using import syntax to satisfy IDEs configured for v4 */
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+html, body, #root { height: 100%; }
+.video-wrap { position: relative; width: 100%; max-width: 1024px; height: 480px; }
+.video { width: 100%; height: 100%; background: #000; object-fit: cover; }
+.overlay { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+
+

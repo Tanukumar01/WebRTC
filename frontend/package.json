@@ -1,0 +1,30 @@
+{
+  "name": "webrtc-ml-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 5173",
+    "serve": "serve -s dist -l 5173",
+    "postinstall": "node scripts/postinstall.js || echo postinstall-ignored"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.22.0",
+    "@xenova/transformers": "^2.17.2",
+    "qrcode": "^1.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.20",
+    "daisyui": "^4.12.14",
+    "postcss": "^8.4.41",
+    "serve": "^10.0.2",
+    "tailwindcss": "^3.4.13",
+    "vite": "^7.1.3"
+  }
+}

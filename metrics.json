@@ -1,0 +1,12 @@
+﻿{
+    "network_latency_p50":  30,
+    "e2e_latency_p95":  280,
+    "downlink_kbps":  50,
+    "e2e_latency_p50":  150,
+    "fps":  12.5,
+    "server_latency_p50":  120,
+    "timestamp":  "2025-08-21T09:51:42Z",
+    "uplink_kbps":  800,
+    "mode":  "server",
+    "duration":  30
+}

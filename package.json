@@ -1,0 +1,28 @@
+{
+  "name": "webrtc-ml-demo",
+  "version": "1.0.0",
+  "description": "WebRTC + ML Demo with cloud inference",
+  "private": true,
+  "scripts": {
+    "setup": "node setup-api.js",
+    "status": "node check-status.js",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:frontend\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev -- --host",
+    "install:all": "npm install && cd server && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "concurrently \"npm run start:server\" \"npm run start:frontend\"",
+    "start:server": "cd server && npm start",
+    "start:frontend": "cd frontend && npm run serve"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.1",
+    "ultralytics": "^1.0.0"
+  }
+}
